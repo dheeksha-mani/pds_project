@@ -1,0 +1,5 @@
+Features,Model,Best params,Val RMSE
+A: Pollution only,Decision Tree,"{'min_samples_leaf': 20, 'max_depth': 12}",16.402
+A: Pollution only,Random Forest,"{'n_estimators': 100, 'min_samples_leaf': 3, 'max_features': 0.5, 'max_depth': 15}",15.666
+B: Pollution + Temp,Decision Tree,"{'min_samples_leaf': 20, 'max_depth': 12}",16.569
+B: Pollution + Temp,Random Forest,"{'n_estimators': 100, 'min_samples_leaf': 3, 'max_features': 0.5, 'max_depth': 15}",15.574

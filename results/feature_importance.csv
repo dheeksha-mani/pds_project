@@ -1,0 +1,7 @@
+,Impurity importance,Permutation importance (RMSE increase)
+PM10,0.5831,83.3842
+CO,0.2871,38.3716
+NO2,0.0802,1.3456
+SO2,0.0198,1.9885
+TEMP,0.0179,0.7834
+O3,0.0119,1.2

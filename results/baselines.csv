@@ -1,0 +1,3 @@
+Model,MAE,RMSE,R2
+Predict train mean,78.436,108.025,-0.038
+Persistence (previous hour),10.181,19.478,0.945

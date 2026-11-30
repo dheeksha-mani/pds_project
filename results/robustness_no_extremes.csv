@@ -1,0 +1,7 @@
+Features,Model,MAE,RMSE,R2
+A: Pollution only,Linear Regression,17.351,25.522,0.861
+A: Pollution only,Decision Tree,13.705,21.558,0.901
+A: Pollution only,Random Forest,13.186,20.247,0.913
+B: Pollution + Temp,Linear Regression,16.971,25.438,0.862
+B: Pollution + Temp,Decision Tree,13.273,20.816,0.908
+B: Pollution + Temp,Random Forest,12.62,19.687,0.917
